@@ -1,0 +1,24 @@
+# Python and PyInstaller
+__pycache__/
+*.py[cod]
+build_pyinstaller/
+release/
+*.spec
+
+# Backups and local experiments
+_way_originals/
+test/
+test3/
+check1/
+winaa/
+40/
+
+# Proprietary game and user data: do not publish these by default
+*.way
+*.json
+map.jpg
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

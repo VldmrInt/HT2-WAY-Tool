@@ -1,0 +1,5 @@
+# Optional: enables the map.jpg hint window.
+Pillow>=10.0
+
+# Development/build dependency (not needed to run waytool.py from source).
+PyInstaller>=6.0
